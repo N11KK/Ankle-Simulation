@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Right Ankle — Anterior / Slight Anterolateral View</title>
+
 <style>
 :root{
   --bg:#07131a;
@@ -16,7 +17,9 @@
   --orange:#f09b3f;
   --red:#ff555c;
 }
+
 *{box-sizing:border-box}
+
 body{
   margin:0;
   min-height:100vh;
@@ -26,54 +29,275 @@ body{
     radial-gradient(circle at 15% 8%,rgba(66,128,151,.16),transparent 34%),
     var(--bg);
 }
-.app{max-width:1450px;margin:auto;padding:22px}
-.header{display:flex;justify-content:space-between;gap:18px;align-items:flex-end;flex-wrap:wrap;margin-bottom:16px}
-h1{margin:0;font-size:clamp(1.45rem,2.4vw,2.2rem);letter-spacing:-.03em}
-.header p{margin:7px 0 0;max-width:850px;color:var(--muted);line-height:1.45}
-.readout{padding:11px 15px;border:1px solid #315260;border-radius:14px;background:#0c202b;min-width:165px}
-.readout small{display:block;color:#8aa6b1;text-transform:uppercase;letter-spacing:.12em;font-size:.7rem}
-.readout strong{display:block;font-size:2rem;line-height:1.05;margin-top:3px}
-.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(310px,.72fr);gap:18px}
-.card{border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#102630,#0a1a22);box-shadow:0 18px 50px rgba(0,0,0,.24)}
-.visual{padding:14px}
-.visual-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:.88rem;margin-bottom:9px}
-.badge{border:1px solid #2b6473;border-radius:999px;padding:7px 10px;color:#a9edf3;background:rgba(63,166,188,.08);font-size:.75rem;font-weight:800}
-svg{display:block;width:100%;height:auto;aspect-ratio:105/82;border-radius:14px;background:
-  radial-gradient(circle at 50% 45%,rgba(255,255,255,.04),transparent 32%),
-  linear-gradient(180deg,#0b1b23,#07151c)}
-.controls{margin-top:10px;padding:15px 4px 2px}
-.control-title{display:flex;justify-content:space-between;font-size:.85rem;font-weight:750;margin-bottom:7px}
-input[type=range]{width:100%;accent-color:#7ddce6}
-.note{margin-top:8px;color:#87a4af;font-size:.79rem;line-height:1.45}
-.side{display:flex;flex-direction:column;gap:18px}
-.panel{padding:16px}
-.panel h2{margin:0 0 10px;font-size:1rem}
-.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.phase{padding:9px 6px;border:1px solid #294653;border-radius:11px;opacity:.4;text-align:center}
-.phase strong{display:block;font-size:.86rem}
-.phase span{display:block;color:#98adb7;font-size:.72rem}
-.phase.active{opacity:1}
-.phase.normal.active{background:rgba(67,209,125,.09);border-color:#3f9363}
-.phase.strain.active{background:rgba(240,155,63,.09);border-color:#a87331}
-.phase.tear.active{background:rgba(255,85,92,.09);border-color:#a8464c}
-.rev{margin-top:10px;padding:10px 11px;border-radius:10px;background:#081820;border:1px solid #2f4d59;font-weight:800}
-.rev.green{color:#66e49a}.rev.orange{color:#ffd06e}.rev.red{color:#ff7f84}
-.rows{display:grid;gap:7px}
-.row{display:grid;grid-template-columns:54px 1fr;gap:8px;padding:8px 9px;border-radius:9px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.05)}
-.row b{font-size:.84rem}
-.row span{font-size:.83rem;font-weight:700}
-.legend{display:flex;gap:12px;flex-wrap:wrap}
-.key{display:flex;align-items:center;gap:6px;color:#c8d8de;font-size:.82rem}
-.sw{width:24px;height:7px;border-radius:999px}.g{background:var(--green)}.y{background:var(--yellow)}.o{background:var(--orange)}.r{background:var(--red)}
-.anatomy-copy{color:#9db3bc;font-size:.82rem;line-height:1.48}
 
-/* SVG anatomy */
+.app{
+  max-width:1450px;
+  margin:auto;
+  padding:22px;
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  gap:18px;
+  align-items:flex-end;
+  flex-wrap:wrap;
+  margin-bottom:16px;
+}
+
+h1{
+  margin:0;
+  font-size:clamp(1.45rem,2.4vw,2.2rem);
+  letter-spacing:-.03em;
+}
+
+.header p{
+  margin:7px 0 0;
+  max-width:850px;
+  color:var(--muted);
+  line-height:1.45;
+}
+
+.readout{
+  padding:11px 15px;
+  border:1px solid #315260;
+  border-radius:14px;
+  background:#0c202b;
+  min-width:165px;
+}
+
+.readout small{
+  display:block;
+  color:#8aa6b1;
+  text-transform:uppercase;
+  letter-spacing:.12em;
+  font-size:.7rem;
+}
+
+.readout strong{
+  display:block;
+  font-size:2rem;
+  line-height:1.05;
+  margin-top:3px;
+}
+
+.layout{
+  display:grid;
+  grid-template-columns:minmax(0,1.7fr) minmax(310px,.72fr);
+  gap:18px;
+}
+
+.card{
+  border:1px solid var(--line);
+  border-radius:18px;
+  background:linear-gradient(180deg,#102630,#0a1a22);
+  box-shadow:0 18px 50px rgba(0,0,0,.24);
+}
+
+.visual{
+  padding:14px;
+}
+
+.visual-head{
+  display:flex;
+  justify-content:space-between;
+  gap:10px;
+  align-items:center;
+  flex-wrap:wrap;
+  color:var(--muted);
+  font-size:.88rem;
+  margin-bottom:9px;
+}
+
+.badge{
+  border:1px solid #2b6473;
+  border-radius:999px;
+  padding:7px 10px;
+  color:#a9edf3;
+  background:rgba(63,166,188,.08);
+  font-size:.75rem;
+  font-weight:800;
+}
+
+svg{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:105/82;
+  border-radius:14px;
+  background:
+    radial-gradient(circle at 50% 45%,rgba(255,255,255,.04),transparent 32%),
+    linear-gradient(180deg,#0b1b23,#07151c);
+}
+
+.controls{
+  margin-top:10px;
+  padding:15px 4px 2px;
+}
+
+.control-title{
+  display:flex;
+  justify-content:space-between;
+  font-size:.85rem;
+  font-weight:750;
+  margin-bottom:7px;
+}
+
+input[type=range]{
+  width:100%;
+  accent-color:#7ddce6;
+}
+
+.note{
+  margin-top:8px;
+  color:#87a4af;
+  font-size:.79rem;
+  line-height:1.45;
+}
+
+.side{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.panel{
+  padding:16px;
+}
+
+.panel h2{
+  margin:0 0 10px;
+  font-size:1rem;
+}
+
+.phases{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:8px;
+}
+
+.phase{
+  padding:9px 6px;
+  border:1px solid #294653;
+  border-radius:11px;
+  opacity:.4;
+  text-align:center;
+}
+
+.phase strong{
+  display:block;
+  font-size:.86rem;
+}
+
+.phase span{
+  display:block;
+  color:#98adb7;
+  font-size:.72rem;
+}
+
+.phase.active{
+  opacity:1;
+}
+
+.phase.normal.active{
+  background:rgba(67,209,125,.09);
+  border-color:#3f9363;
+}
+
+.phase.grade1.active{
+  background:rgba(240,216,74,.09);
+  border-color:#9b8f34;
+}
+
+.phase.grade2.active{
+  background:rgba(240,155,63,.09);
+  border-color:#a87331;
+}
+
+.phase.grade3.active{
+  background:rgba(255,85,92,.09);
+  border-color:#a8464c;
+}
+
+.rev{
+  margin-top:10px;
+  padding:10px 11px;
+  border-radius:10px;
+  background:#081820;
+  border:1px solid #2f4d59;
+  font-weight:800;
+}
+
+.rev.green{color:#66e49a}
+.rev.yellow{color:#f0d84a}
+.rev.orange{color:#ffd06e}
+.rev.red{color:#ff7f84}
+
+.rows{
+  display:grid;
+  gap:7px;
+}
+
+.row{
+  display:grid;
+  grid-template-columns:54px 1fr;
+  gap:8px;
+  padding:8px 9px;
+  border-radius:9px;
+  background:rgba(255,255,255,.025);
+  border:1px solid rgba(255,255,255,.05);
+}
+
+.row b{
+  font-size:.84rem;
+}
+
+.row span{
+  font-size:.83rem;
+  font-weight:700;
+}
+
+.legend{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.key{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  color:#c8d8de;
+  font-size:.82rem;
+}
+
+.sw{
+  width:24px;
+  height:7px;
+  border-radius:999px;
+}
+
+.g{background:var(--green)}
+.y{background:var(--yellow)}
+.o{background:var(--orange)}
+.r{background:var(--red)}
+
+.anatomy-copy{
+  color:#9db3bc;
+  font-size:.82rem;
+  line-height:1.48;
+}
+
+
+/* ================= SVG ANATOMY ================= */
+
 .bone{
   stroke:#756545;
   stroke-width:1.8;
   stroke-linejoin:round;
   vector-effect:non-scaling-stroke;
 }
+
 .cortex{
   fill:none;
   stroke:rgba(81,61,34,.42);
@@ -81,6 +305,7 @@ input[type=range]{width:100%;accent-color:#7ddce6}
   stroke-linecap:round;
   vector-effect:non-scaling-stroke;
 }
+
 .hi{
   fill:none;
   stroke:rgba(255,252,232,.36);
@@ -88,6 +313,7 @@ input[type=range]{width:100%;accent-color:#7ddce6}
   stroke-linecap:round;
   vector-effect:non-scaling-stroke;
 }
+
 .joint{
   fill:none;
   stroke:rgba(181,235,240,.58);
@@ -95,28 +321,75 @@ input[type=range]{width:100%;accent-color:#7ddce6}
   stroke-linecap:round;
   vector-effect:non-scaling-stroke;
 }
-.axis{stroke:#65cddd;stroke-width:1.6;stroke-dasharray:7 7;opacity:.32}
-.guide{fill:#8edce6;font-size:11px;font-weight:800;paint-order:stroke;stroke:#07141b;stroke-width:3px}
-.lig-shadow{fill:none;stroke:rgba(0,0,0,.38);stroke-width:18;stroke-linecap:round}
-.lig{fill:none;stroke-width:11;stroke-linecap:round;stroke-linejoin:round;filter:url(#ligGlow)}
-.fiber{fill:none;stroke:rgba(255,255,255,.46);stroke-width:1.3;stroke-linecap:round}
-.fray{fill:none;stroke:#ff6c72;stroke-width:3;stroke-linecap:round}
 
-/* PTFL is posterior/deeper, so in an anterior-oblique view it should read as slightly more hidden */
+.axis{
+  stroke:#65cddd;
+  stroke-width:1.6;
+  stroke-dasharray:7 7;
+  opacity:.32;
+}
+
+.guide{
+  fill:#8edce6;
+  font-size:11px;
+  font-weight:800;
+  paint-order:stroke;
+  stroke:#07141b;
+  stroke-width:3px;
+}
+
+.lig-shadow{
+  fill:none;
+  stroke:rgba(0,0,0,.38);
+  stroke-width:18;
+  stroke-linecap:round;
+}
+
+.lig{
+  fill:none;
+  stroke-width:11;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  filter:url(#ligGlow);
+}
+
+.fiber{
+  fill:none;
+  stroke:rgba(255,255,255,.46);
+  stroke-width:1.3;
+  stroke-linecap:round;
+}
+
+.fray{
+  fill:none;
+  stroke:#ff6c72;
+  stroke-width:3;
+  stroke-linecap:round;
+}
+
 #ptflShadowA,#ptflShadowB{
   opacity:.22;
 }
+
 #ptflA,#ptflB{
   opacity:.74;
 }
+
 #ptflFiber1,#ptflFiber2,#ptflFiber3{
   opacity:.38;
 }
 
-.lig-tag rect{fill:rgba(5,18,24,.95);stroke:#42616c}
-.lig-tag text{fill:#ecf7f9;font-size:12px;font-weight:850}
+.lig-tag rect{
+  fill:rgba(5,18,24,.95);
+  stroke:#42616c;
+}
 
-/* PTFL posterior/deep teaching callout */
+.lig-tag text{
+  fill:#ecf7f9;
+  font-size:12px;
+  font-weight:850;
+}
+
 .ptfl-posterior-note rect{
   fill:rgba(8,25,33,.97);
   stroke:#79aeb9;
@@ -144,398 +417,1227 @@ input[type=range]{width:100%;accent-color:#7ddce6}
   marker-end:url(#arrow);
   opacity:.9;
 }
-.bone-label{fill:#dcecf0;font-size:11px;font-weight:800;paint-order:stroke;stroke:#07141b;stroke-width:3px}
-.bone-line{stroke:#6f929d;stroke-width:1;fill:none;opacity:.85}
-.mobile-bone{transform-box:fill-box;transform-origin:center}
-@media(max-width:950px){.layout{grid-template-columns:1fr}}
+
+.bone-label{
+  fill:#dcecf0;
+  font-size:11px;
+  font-weight:800;
+  paint-order:stroke;
+  stroke:#07141b;
+  stroke-width:3px;
+}
+
+.bone-line{
+  stroke:#6f929d;
+  stroke-width:1;
+  fill:none;
+  opacity:.85;
+}
+
+.mobile-bone{
+  transform-box:fill-box;
+  transform-origin:center;
+}
+
+@media(max-width:950px){
+  .layout{
+    grid-template-columns:1fr;
+  }
+}
+
+
+/* =========================================================
+   TABLET FIT ONLY
+   Everything above remains the original working model.
+   ========================================================= */
+
+html,
+body{
+  width:100%;
+  height:100%;
+  overflow:hidden;
+}
+
+body{
+  position:relative;
+}
+
+/* Remove only title + intro. Keep the angle readout. */
+.header{
+  justify-content:flex-end;
+  margin-bottom:8px;
+}
+
+.header > div:first-child{
+  display:none;
+}
+
+/* Remove only the long paragraph under the slider. */
+.note{
+  display:none !important;
+}
+
+/*
+  Keep the original working desktop layout exactly as designed.
+  The entire app is then uniformly scaled to the available screen.
+*/
+.app{
+  width:1450px;
+  max-width:none;
+  margin:0;
+  position:absolute;
+  left:0;
+  top:0;
+  transform-origin:top left;
+  will-change:transform;
+}
+
+/*
+  Do NOT switch to a one-column layout on the tablet.
+*/
+@media(max-width:950px){
+  .layout{
+    grid-template-columns:minmax(0,1.7fr) minmax(310px,.72fr);
+  }
+}
+
 </style>
 </head>
 
+
 <body>
+
 <div class="app">
 
   <div class="header">
+
     <div>
       <h1>Right Ankle Inversion — Anterior / Slight Anterolateral View</h1>
+
       <p>
-        Rebuilt from scratch so the foot is viewed primarily from the <strong>front</strong>, with only a small lateral bias.
-        The hallux is medial on the left of the image, the fifth ray and fibula are lateral on the right, and the full forefoot including the toes is now kept within the canvas.
+        Rebuilt from scratch so the foot is viewed primarily from the
+        <strong>front</strong>, with only a small lateral bias.
+        The hallux is medial on the left of the image, the fifth ray and
+        fibula are lateral on the right, and the full forefoot including
+        the toes is now kept within the canvas.
       </p>
     </div>
+
     <div class="readout">
       <small>Inversion angle</small>
       <strong><span id="angleOut">0</span>°</strong>
     </div>
+
   </div>
+
 
   <div class="layout">
 
     <section class="card visual">
+
       <div class="visual-head">
-        <span>Right foot · anterior view with slight lateral bias · hallux ← medial | lateral → fifth toe</span>
-        <span class="badge">INVERSION ONLY</span>
+
+        <span>
+          Right foot · anterior view with slight lateral bias ·
+          hallux ← medial | lateral → fifth toe
+        </span>
+
+        <span class="badge">
+          INVERSION ONLY
+        </span>
+
       </div>
 
-      <svg id="footSvg" viewBox="0 0 1050 820" aria-label="Anterior anterolateral view of the right ankle and foot skeleton">
+
+      <svg
+        id="footSvg"
+        viewBox="0 0 1050 820"
+        aria-label="Anterior anterolateral view of the right ankle and foot skeleton"
+      >
 
         <defs>
-          <linearGradient id="bone" x1="0" y1="0" x2="1" y2="1">
+
+          <linearGradient
+            id="bone"
+            x1="0"
+            y1="0"
+            x2="1"
+            y2="1"
+          >
             <stop offset="0" stop-color="#fffbed"/>
             <stop offset=".22" stop-color="#eee1ba"/>
             <stop offset=".53" stop-color="#d1bb87"/>
             <stop offset=".80" stop-color="#a68f60"/>
             <stop offset="1" stop-color="#796742"/>
           </linearGradient>
-          <radialGradient id="jointBone" cx=".32" cy=".25" r=".9">
+
+
+          <radialGradient
+            id="jointBone"
+            cx=".32"
+            cy=".25"
+            r=".9"
+          >
             <stop offset="0" stop-color="#fffef1"/>
             <stop offset=".36" stop-color="#eadbb0"/>
             <stop offset=".72" stop-color="#bea570"/>
             <stop offset="1" stop-color="#806b46"/>
           </radialGradient>
-          <linearGradient id="shaft" x1="0" y1=".15" x2="1" y2=".85">
+
+
+          <linearGradient
+            id="shaft"
+            x1="0"
+            y1=".15"
+            x2="1"
+            y2=".85"
+          >
             <stop offset="0" stop-color="#f7ecc8"/>
             <stop offset=".42" stop-color="#dbc590"/>
             <stop offset=".72" stop-color="#ad9662"/>
             <stop offset="1" stop-color="#806d46"/>
           </linearGradient>
-          <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-            <feDropShadow dx="0" dy="5" stdDeviation="4.5" flood-color="#000" flood-opacity=".38"/>
+
+
+          <filter
+            id="shadow"
+            x="-30%"
+            y="-30%"
+            width="160%"
+            height="160%"
+          >
+            <feDropShadow
+              dx="0"
+              dy="5"
+              stdDeviation="4.5"
+              flood-color="#000"
+              flood-opacity=".38"
+            />
           </filter>
-          <filter id="ligGlow" x="-80%" y="-80%" width="260%" height="260%">
-            <feGaussianBlur stdDeviation="1.3" result="b"/>
-            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+
+
+          <filter
+            id="ligGlow"
+            x="-80%"
+            y="-80%"
+            width="260%"
+            height="260%"
+          >
+            <feGaussianBlur
+              stdDeviation="1.3"
+              result="b"
+            />
+
+            <feMerge>
+              <feMergeNode in="b"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
           </filter>
+
         </defs>
 
-        <!-- fixed leg -->
-        <g id="fixedLeg" filter="url(#shadow)">
 
-          <!-- tibia: broad anterior distal tibia, medial malleolus on image-left -->
-          <path class="bone" fill="url(#shaft)" d="
-            M410 35
-            C430 27 478 27 499 35
-            C508 40 512 49 511 63
-            L506 118
-            C504 162 502 208 504 249
-            C505 276 512 296 523 314
-            L536 333
-            C543 344 542 357 534 366
-            C525 376 508 380 488 381
-            L437 381
-            C418 381 402 377 392 369
-            C382 361 379 350 384 340
-            L395 321
-            C405 302 409 278 408 250
-            L404 174
-            L399 111
-            L395 62
-            C394 48 400 39 410 35
-            Z"/>
-          <path class="hi" d="M432 47 C438 111 439 185 439 257 C439 298 437 325 432 347"/>
-          <path class="cortex" d="M483 45 C481 120 477 195 479 264 C480 303 487 329 499 350"/>
-          <path class="joint" d="M396 330 C425 338 470 339 506 331"/>
+        <!-- ================= FIXED LEG ================= -->
 
-          <!-- medial malleolus -->
-          <path class="bone" fill="url(#jointBone)" d="
-            M390 323
-            C379 329 372 340 371 353
-            C370 367 376 380 386 389
-            C394 396 404 395 409 387
-            C414 378 410 367 410 354
-            C410 342 408 331 401 325
-            C398 322 394 321 390 323 Z"/>
+        <g
+          id="fixedLeg"
+          filter="url(#shadow)"
+        >
 
-          <!-- fibula: on image-right, more visible because camera is slightly lateral -->
-          <path class="bone" fill="url(#shaft)" d="
-            M548 44
-            C558 37 575 38 584 46
-            C592 54 594 66 592 82
-            L587 132
-            C584 173 582 217 583 253
-            C584 282 589 305 596 322
-            C603 340 608 355 607 370
-            C607 386 601 402 592 414
-            C584 424 574 429 566 425
-            C557 421 554 410 557 398
-            C561 382 565 369 562 353
-            C558 334 552 315 551 290
-            L550 241
-            L551 184
-            L548 128
-            L543 76
-            C541 61 543 50 548 44
-            Z"/>
-          <path class="hi" d="M563 54 C568 121 564 195 566 266 C566 310 571 338 579 360"/>
-          <path class="cortex" d="M580 319 C588 337 592 356 589 377 C587 394 580 407 571 417"/>
-          <path class="joint" d="M562 326 C575 336 586 348 591 363"/>
+          <!-- TIBIA -->
+
+          <path
+            class="bone"
+            fill="url(#shaft)"
+            d="
+              M410 35
+              C430 27 478 27 499 35
+              C508 40 512 49 511 63
+              L506 118
+              C504 162 502 208 504 249
+              C505 276 512 296 523 314
+              L536 333
+              C543 344 542 357 534 366
+              C525 376 508 380 488 381
+              L437 381
+              C418 381 402 377 392 369
+              C382 361 379 350 384 340
+              L395 321
+              C405 302 409 278 408 250
+              L404 174
+              L399 111
+              L395 62
+              C394 48 400 39 410 35
+              Z
+            "
+          />
+
+          <path
+            class="hi"
+            d="
+              M432 47
+              C438 111 439 185 439 257
+              C439 298 437 325 432 347
+            "
+          />
+
+          <path
+            class="cortex"
+            d="
+              M483 45
+              C481 120 477 195 479 264
+              C480 303 487 329 499 350
+            "
+          />
+
+          <path
+            class="joint"
+            d="
+              M396 330
+              C425 338 470 339 506 331
+            "
+          />
+
+
+          <!-- MEDIAL MALLEOLUS -->
+
+          <path
+            class="bone"
+            fill="url(#jointBone)"
+            d="
+              M390 323
+              C379 329 372 340 371 353
+              C370 367 376 380 386 389
+              C394 396 404 395 409 387
+              C414 378 410 367 410 354
+              C410 342 408 331 401 325
+              C398 322 394 321 390 323
+              Z
+            "
+          />
+
+
+          <!-- FIBULA -->
+
+          <path
+            class="bone"
+            fill="url(#shaft)"
+            d="
+              M548 44
+              C558 37 575 38 584 46
+              C592 54 594 66 592 82
+              L587 132
+              C584 173 582 217 583 253
+              C584 282 589 305 596 322
+              C603 340 608 355 607 370
+              C607 386 601 402 592 414
+              C584 424 574 429 566 425
+              C557 421 554 410 557 398
+              C561 382 565 369 562 353
+              C558 334 552 315 551 290
+              L550 241
+              L551 184
+              L548 128
+              L543 76
+              C541 61 543 50 548 44
+              Z
+            "
+          />
+
+          <path
+            class="hi"
+            d="
+              M563 54
+              C568 121 564 195 566 266
+              C566 310 571 338 579 360
+            "
+          />
+
+          <path
+            class="cortex"
+            d="
+              M580 319
+              C588 337 592 356 589 377
+              C587 394 580 407 571 417
+            "
+          />
+
+          <path
+            class="joint"
+            d="
+              M562 326
+              C575 336 586 348 591 363
+            "
+          />
+
         </g>
 
-        <!-- motion axis -->
-        <line class="axis" x1="300" y1="430" x2="762" y2="430"/>
-        <text class="guide" x="615" y="415">transverse visual cue — foot rolls, leg stays fixed</text>
 
-        <!-- MOBILE FOOT -->
+        <!-- MOTION AXIS -->
+
+        <line
+          class="axis"
+          x1="300"
+          y1="430"
+          x2="762"
+          y2="430"
+        />
+
+        <text
+          class="guide"
+          x="615"
+          y="415"
+        >
+          transverse visual cue — foot rolls, leg stays fixed
+        </text>
+
+
+        <!-- ================= MOBILE FOOT ================= -->
+
         <g id="mobileFoot">
 
-          <!-- calcaneus: mostly posterior/inferior in anterior view, but lateral body visible -->
-          <g class="mobile-bone" data-side="0.62" filter="url(#shadow)">
-            <path class="bone" fill="url(#bone)" d="
-              M468 398
-              C479 386 497 379 516 379
-              C540 378 561 387 574 401
-              C585 413 590 429 588 445
-              C587 459 580 473 569 483
-              C557 494 541 502 521 505
-              C501 508 483 504 470 496
-              C457 488 450 477 450 464
-              C450 451 455 438 460 426
-              C463 418 465 406 468 398
-              Z"/>
-            <path class="joint" d="M484 397 C502 389 529 389 551 399"/>
-            <path class="cortex" d="M458 450 C481 460 516 463 550 456"/>
-            <path class="hi" d="M478 405 C495 397 516 395 534 399"/>
+
+          <!-- CALCANEUS -->
+
+          <g
+            class="mobile-bone"
+            data-side="0.62"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#bone)"
+              d="
+                M468 398
+                C479 386 497 379 516 379
+                C540 378 561 387 574 401
+                C585 413 590 429 588 445
+                C587 459 580 473 569 483
+                C557 494 541 502 521 505
+                C501 508 483 504 470 496
+                C457 488 450 477 450 464
+                C450 451 455 438 460 426
+                C463 418 465 406 468 398
+                Z
+              "
+            />
+
+            <path
+              class="joint"
+              d="
+                M484 397
+                C502 389 529 389 551 399
+              "
+            />
+
+            <path
+              class="cortex"
+              d="
+                M458 450
+                C481 460 516 463 550 456
+              "
+            />
+
+            <path
+              class="hi"
+              d="
+                M478 405
+                C495 397 516 395 534 399
+              "
+            />
+
           </g>
 
-          <!-- talus: broad dome, neck and head visible anteriorly -->
-          <g class="mobile-bone" data-side="0.25" filter="url(#shadow)">
-            <path class="bone" fill="url(#jointBone)" d="
-              M422 366
-              C430 348 446 335 467 330
-              C489 324 515 326 533 337
-              C547 345 555 357 558 371
-              C560 384 557 397 549 406
-              C542 414 531 418 520 420
-              L500 423
-              C490 425 482 431 475 438
-              C468 445 457 447 447 443
-              L428 436
-              C414 431 405 422 403 409
-              C401 397 407 379 422 366
-              Z"/>
-            <path class="joint" d="M428 363 C448 347 481 341 514 347 C530 350 543 356 552 365"/>
-            <path class="cortex" d="M483 338 C484 358 488 378 498 395"/>
-            <path class="cortex" d="M525 348 C531 364 533 381 529 397"/>
-            <path class="hi" d="M439 354 C458 343 480 340 500 343"/>
+
+          <!-- TALUS -->
+
+          <g
+            class="mobile-bone"
+            data-side="0.25"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M422 366
+                C430 348 446 335 467 330
+                C489 324 515 326 533 337
+                C547 345 555 357 558 371
+                C560 384 557 397 549 406
+                C542 414 531 418 520 420
+                L500 423
+                C490 425 482 431 475 438
+                C468 445 457 447 447 443
+                L428 436
+                C414 431 405 422 403 409
+                C401 397 407 379 422 366
+                Z
+              "
+            />
+
+            <path
+              class="joint"
+              d="
+                M428 363
+                C448 347 481 341 514 347
+                C530 350 543 356 552 365
+              "
+            />
+
+            <path
+              class="cortex"
+              d="
+                M483 338
+                C484 358 488 378 498 395
+              "
+            />
+
+            <path
+              class="cortex"
+              d="
+                M525 348
+                C531 364 533 381 529 397
+              "
+            />
+
+            <path
+              class="hi"
+              d="
+                M439 354
+                C458 343 480 340 500 343
+              "
+            />
+
           </g>
 
-          <!-- navicular: boat-shaped, sits distal to talar head -->
-          <g class="mobile-bone" data-side="-0.02" filter="url(#shadow)">
-            <path class="bone" fill="url(#jointBone)" d="
-              M412 443
-              C423 435 440 431 456 433
-              C474 435 492 442 503 452
-              C513 460 518 471 516 481
-              C514 491 507 499 496 504
-              C484 510 468 513 452 511
-              C436 509 423 504 414 496
-              C406 488 402 478 405 468
-              C407 458 407 449 412 443
-              Z"/>
-            <path class="joint" d="M413 448 C407 459 407 476 414 489"/>
-            <path class="cortex" d="M490 448 C497 462 499 481 494 499"/>
-            <path class="hi" d="M425 441 C447 439 470 445 488 454"/>
-            <!-- navicular tuberosity -->
-            <path class="bone" fill="url(#bone)" d="
-              M411 478
-              C400 477 393 482 392 490
-              C391 498 398 505 407 506
-              C415 507 422 502 422 495
-              C422 487 418 481 411 478 Z"/>
+
+          <!-- NAVICULAR -->
+
+          <g
+            class="mobile-bone"
+            data-side="-0.02"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M412 443
+                C423 435 440 431 456 433
+                C474 435 492 442 503 452
+                C513 460 518 471 516 481
+                C514 491 507 499 496 504
+                C484 510 468 513 452 511
+                C436 509 423 504 414 496
+                C406 488 402 478 405 468
+                C407 458 407 449 412 443
+                Z
+              "
+            />
+
+            <path
+              class="joint"
+              d="
+                M413 448
+                C407 459 407 476 414 489
+              "
+            />
+
+            <path
+              class="cortex"
+              d="
+                M490 448
+                C497 462 499 481 494 499
+              "
+            />
+
+            <path
+              class="hi"
+              d="
+                M425 441
+                C447 439 470 445 488 454
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#bone)"
+              d="
+                M411 478
+                C400 477 393 482 392 490
+                C391 498 398 505 407 506
+                C415 507 422 502 422 495
+                C422 487 418 481 411 478
+                Z
+              "
+            />
+
           </g>
 
-          <!-- lateral cuneiform -->
-          <g class="mobile-bone" data-side="0.28" filter="url(#shadow)">
-            <path class="bone" fill="url(#bone)" d="
-              M481 509
-              L503 505
-              C513 504 522 509 528 518
-              L536 531
-              C541 540 541 550 536 558
-              L529 567
-              C523 575 513 579 503 577
-              L491 573
-              C482 570 476 563 473 554
-              L471 538
-              C470 527 474 516 481 509 Z"/>
-            <path class="cortex" d="M492 509 C498 526 499 551 493 571"/>
+
+          <!-- LATERAL CUNEIFORM -->
+
+          <g
+            class="mobile-bone"
+            data-side="0.28"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#bone)"
+              d="
+                M481 509
+                L503 505
+                C513 504 522 509 528 518
+                L536 531
+                C541 540 541 550 536 558
+                L529 567
+                C523 575 513 579 503 577
+                L491 573
+                C482 570 476 563 473 554
+                L471 538
+                C470 527 474 516 481 509
+                Z
+              "
+            />
+
+            <path
+              class="cortex"
+              d="
+                M492 509
+                C498 526 499 551 493 571
+              "
+            />
+
           </g>
 
-          <!-- intermediate cuneiform -->
-          <g class="mobile-bone" data-side="-0.08" filter="url(#shadow)">
-            <path class="bone" fill="url(#bone)" d="
-              M444 505
-              L460 502
-              C469 502 477 507 481 516
-              L485 529
-              C488 538 485 547 479 554
-              L472 561
-              C466 567 456 569 448 565
-              L439 560
-              C431 555 427 547 428 538
-              L430 521
-              C431 514 437 508 444 505 Z"/>
-            <path class="cortex" d="M451 506 C455 521 455 545 451 562"/>
+
+          <!-- INTERMEDIATE CUNEIFORM -->
+
+          <g
+            class="mobile-bone"
+            data-side="-0.08"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#bone)"
+              d="
+                M444 505
+                L460 502
+                C469 502 477 507 481 516
+                L485 529
+                C488 538 485 547 479 554
+                L472 561
+                C466 567 456 569 448 565
+                L439 560
+                C431 555 427 547 428 538
+                L430 521
+                C431 514 437 508 444 505
+                Z
+              "
+            />
+
+            <path
+              class="cortex"
+              d="
+                M451 506
+                C455 521 455 545 451 562
+              "
+            />
+
           </g>
 
-          <!-- medial cuneiform: largest, wedge-shaped -->
-          <g class="mobile-bone" data-side="-0.55" filter="url(#shadow)">
-            <path class="bone" fill="url(#bone)" d="
-              M395 500
-              L417 496
-              C429 495 439 501 444 511
-              L450 527
-              C454 539 452 551 445 561
-              L435 572
-              C427 581 414 584 403 579
-              L390 572
-              C379 566 373 557 373 546
-              L376 522
-              C377 511 384 503 395 500 Z"/>
-            <path class="cortex" d="M407 501 C413 520 412 552 404 575"/>
-            <path class="joint" d="M438 505 C445 520 447 542 442 558"/>
+
+          <!-- MEDIAL CUNEIFORM -->
+
+          <g
+            class="mobile-bone"
+            data-side="-0.55"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#bone)"
+              d="
+                M395 500
+                L417 496
+                C429 495 439 501 444 511
+                L450 527
+                C454 539 452 551 445 561
+                L435 572
+                C427 581 414 584 403 579
+                L390 572
+                C379 566 373 557 373 546
+                L376 522
+                C377 511 384 503 395 500
+                Z
+              "
+            />
+
+            <path
+              class="cortex"
+              d="
+                M407 501
+                C413 520 412 552 404 575
+              "
+            />
+
+            <path
+              class="joint"
+              d="
+                M438 505
+                C445 520 447 542 442 558
+              "
+            />
+
           </g>
 
-          <!-- cuboid: lateral, blocky irregular -->
-          <g class="mobile-bone" data-side="0.72" filter="url(#shadow)">
-            <path class="bone" fill="url(#bone)" d="
-              M528 495
-              L548 490
-              C561 487 575 491 584 500
-              L594 510
-              C602 519 604 531 600 542
-              L594 557
-              C589 570 579 578 566 581
-              L552 583
-              C539 584 528 579 520 570
-              L512 559
-              C506 550 506 539 509 529
-              L514 510
-              C517 502 522 498 528 495 Z"/>
-            <path class="joint" d="M520 501 C527 494 539 490 550 489"/>
-            <path class="cortex" d="M523 563 C543 570 568 570 589 560"/>
-            <path class="hi" d="M536 496 C554 497 571 502 583 512"/>
+
+          <!-- CUBOID -->
+
+          <g
+            class="mobile-bone"
+            data-side="0.72"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#bone)"
+              d="
+                M528 495
+                L548 490
+                C561 487 575 491 584 500
+                L594 510
+                C602 519 604 531 600 542
+                L594 557
+                C589 570 579 578 566 581
+                L552 583
+                C539 584 528 579 520 570
+                L512 559
+                C506 550 506 539 509 529
+                L514 510
+                C517 502 522 498 528 495
+                Z
+              "
+            />
+
+            <path
+              class="joint"
+              d="
+                M520 501
+                C527 494 539 490 550 489
+              "
+            />
+
+            <path
+              class="cortex"
+              d="
+                M523 563
+                C543 570 568 570 589 560
+              "
+            />
+
+            <path
+              class="hi"
+              d="
+                M536 496
+                C554 497 571 502 583 512
+              "
+            />
+
           </g>
 
-          <!-- METATARSALS -->
+
+          <!-- ================= METATARSALS ================= -->
+
           <!-- 1st -->
-          <g class="mobile-bone" data-side="-0.72" filter="url(#shadow)">
-            <path class="bone" fill="url(#shaft)" d="
-              M393 573
-              C404 568 418 570 427 578
-              C434 585 437 596 434 607
-              L420 661
-              C417 674 408 682 397 682
-              C386 681 378 674 377 664
-              C375 655 379 646 381 636
-              L389 593
-              C390 585 388 578 393 573 Z"/>
-            <path class="hi" d="M404 580 C406 600 401 630 396 655"/>
+
+          <g
+            class="mobile-bone"
+            data-side="-0.72"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#shaft)"
+              d="
+                M393 573
+                C404 568 418 570 427 578
+                C434 585 437 596 434 607
+                L420 661
+                C417 674 408 682 397 682
+                C386 681 378 674 377 664
+                C375 655 379 646 381 636
+                L389 593
+                C390 585 388 578 393 573
+                Z
+              "
+            />
+
+            <path
+              class="hi"
+              d="
+                M404 580
+                C406 600 401 630 396 655
+              "
+            />
+
           </g>
+
 
           <!-- 2nd -->
-          <g class="mobile-bone" data-side="-0.34" filter="url(#shadow)">
-            <path class="bone" fill="url(#shaft)" d="
-              M437 565
-              C446 561 458 563 465 570
-              C470 576 472 585 470 594
-              L461 650
-              C459 661 452 668 443 668
-              C433 668 426 661 425 652
-              C424 643 427 634 428 625
-              L433 582
-              C434 575 432 569 437 565 Z"/>
-            <path class="hi" d="M447 573 C447 592 444 619 442 645"/>
+
+          <g
+            class="mobile-bone"
+            data-side="-0.34"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#shaft)"
+              d="
+                M437 565
+                C446 561 458 563 465 570
+                C470 576 472 585 470 594
+                L461 650
+                C459 661 452 668 443 668
+                C433 668 426 661 425 652
+                C424 643 427 634 428 625
+                L433 582
+                C434 575 432 569 437 565
+                Z
+              "
+            />
+
+            <path
+              class="hi"
+              d="
+                M447 573
+                C447 592 444 619 442 645
+              "
+            />
+
           </g>
+
 
           <!-- 3rd -->
-          <g class="mobile-bone" data-side="0.03" filter="url(#shadow)">
-            <path class="bone" fill="url(#shaft)" d="
-              M480 573
-              C489 568 500 570 507 577
-              C512 583 513 592 511 601
-              L505 653
-              C504 663 497 670 488 670
-              C479 669 472 662 471 653
-              C470 644 472 635 473 627
-              L476 591
-              C477 583 475 577 480 573 Z"/>
-            <path class="hi" d="M490 580 C489 599 488 627 488 648"/>
+
+          <g
+            class="mobile-bone"
+            data-side="0.03"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#shaft)"
+              d="
+                M480 573
+                C489 568 500 570 507 577
+                C512 583 513 592 511 601
+                L505 653
+                C504 663 497 670 488 670
+                C479 669 472 662 471 653
+                C470 644 472 635 473 627
+                L476 591
+                C477 583 475 577 480 573
+                Z
+              "
+            />
+
+            <path
+              class="hi"
+              d="
+                M490 580
+                C489 599 488 627 488 648
+              "
+            />
+
           </g>
+
 
           <!-- 4th -->
-          <g class="mobile-bone" data-side="0.38" filter="url(#shadow)">
-            <path class="bone" fill="url(#shaft)" d="
-              M520 575
-              C529 570 540 572 547 579
-              C552 585 553 594 551 603
-              L548 651
-              C547 661 540 668 531 668
-              C522 668 515 661 514 652
-              C513 644 515 636 516 628
-              L517 592
-              C518 584 516 579 520 575 Z"/>
-            <path class="hi" d="M530 582 C529 602 530 626 530 646"/>
+
+          <g
+            class="mobile-bone"
+            data-side="0.38"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#shaft)"
+              d="
+                M520 575
+                C529 570 540 572 547 579
+                C552 585 553 594 551 603
+                L548 651
+                C547 661 540 668 531 668
+                C522 668 515 661 514 652
+                C513 644 515 636 516 628
+                L517 592
+                C518 584 516 579 520 575
+                Z
+              "
+            />
+
+            <path
+              class="hi"
+              d="
+                M530 582
+                C529 602 530 626 530 646
+              "
+            />
+
           </g>
 
-          <!-- 5th, prominent base -->
-          <g class="mobile-bone" data-side="0.74" filter="url(#shadow)">
-            <path class="bone" fill="url(#shaft)" d="
-              M559 580
-              C570 574 584 577 591 587
-              C596 595 597 606 594 616
-              L588 655
-              C586 666 579 673 570 673
-              C561 673 553 667 552 657
-              C550 649 553 640 554 632
-              L555 602
-              C555 593 554 585 559 580 Z"/>
-            <path class="bone" fill="url(#bone)" d="
-              M559 580
-              C551 571 541 571 536 578
-              C531 585 535 594 545 598
-              L558 601 Z"/>
-            <path class="hi" d="M570 588 C571 606 570 631 568 652"/>
+
+          <!-- 5th -->
+
+          <g
+            class="mobile-bone"
+            data-side="0.74"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#shaft)"
+              d="
+                M559 580
+                C570 574 584 577 591 587
+                C596 595 597 606 594 616
+                L588 655
+                C586 666 579 673 570 673
+                C561 673 553 667 552 657
+                C550 649 553 640 554 632
+                L555 602
+                C555 593 554 585 559 580
+                Z
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#bone)"
+              d="
+                M559 580
+                C551 571 541 571 536 578
+                C531 585 535 594 545 598
+                L558 601
+                Z
+              "
+            />
+
+            <path
+              class="hi"
+              d="
+                M570 588
+                C571 606 570 631 568 652
+              "
+            />
+
           </g>
 
-          <!-- PHALANGES: distal forefoot visible but foreshortened by frontal camera -->
-          <!-- hallux has 2 -->
-          <g class="mobile-bone" data-side="-0.75" filter="url(#shadow)">
-            <path class="bone" fill="url(#jointBone)" d="M382 681 C392 675 406 678 413 687 C418 694 418 702 414 710 L404 730 C399 739 389 741 381 736 C373 731 371 722 374 714 L379 697 C381 691 378 685 382 681 Z"/>
-            <path class="bone" fill="url(#jointBone)" d="M381 741 C390 736 401 739 406 747 C410 754 408 762 402 769 L393 779 C387 786 379 785 374 779 C369 773 370 765 374 759 L378 750 C379 746 378 743 381 741 Z"/>
+
+          <!-- ================= PHALANGES ================= -->
+
+          <!-- HALLUX -->
+
+          <g
+            class="mobile-bone"
+            data-side="-0.75"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M382 681
+                C392 675 406 678 413 687
+                C418 694 418 702 414 710
+                L404 730
+                C399 739 389 741 381 736
+                C373 731 371 722 374 714
+                L379 697
+                C381 691 378 685 382 681
+                Z
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M381 741
+                C390 736 401 739 406 747
+                C410 754 408 762 402 769
+                L393 779
+                C387 786 379 785 374 779
+                C369 773 370 765 374 759
+                L378 750
+                C379 746 378 743 381 741
+                Z
+              "
+            />
+
           </g>
 
-          <!-- toe 2 -->
-          <g class="mobile-bone" data-side="-0.35" filter="url(#shadow)">
-            <path class="bone" fill="url(#jointBone)" d="M430 668 C438 664 448 666 453 673 C457 679 457 687 454 694 L448 707 C444 715 436 717 429 713 C423 709 421 701 424 694 L427 683 C429 678 427 671 430 668 Z"/>
-            <path class="bone" fill="url(#jointBone)" d="M430 717 C437 713 445 715 449 721 C452 726 452 732 449 738 L444 747 C440 754 433 755 428 751 C423 747 422 740 425 735 L428 726 C429 722 428 719 430 717 Z"/>
-            <path class="bone" fill="url(#jointBone)" d="M429 756 C435 753 442 755 445 760 C448 765 447 771 443 776 L438 782 C434 787 428 787 424 783 C420 779 420 773 423 769 L426 762 C427 759 427 757 429 756 Z"/>
+
+          <!-- TOE 2 -->
+
+          <g
+            class="mobile-bone"
+            data-side="-0.35"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M430 668
+                C438 664 448 666 453 673
+                C457 679 457 687 454 694
+                L448 707
+                C444 715 436 717 429 713
+                C423 709 421 701 424 694
+                L427 683
+                C429 678 427 671 430 668
+                Z
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M430 717
+                C437 713 445 715 449 721
+                C452 726 452 732 449 738
+                L444 747
+                C440 754 433 755 428 751
+                C423 747 422 740 425 735
+                L428 726
+                C429 722 428 719 430 717
+                Z
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M429 756
+                C435 753 442 755 445 760
+                C448 765 447 771 443 776
+                L438 782
+                C434 787 428 787 424 783
+                C420 779 420 773 423 769
+                L426 762
+                C427 759 427 757 429 756
+                Z
+              "
+            />
+
           </g>
 
-          <!-- toe 3 -->
-          <g class="mobile-bone" data-side="0.02" filter="url(#shadow)">
-            <path class="bone" fill="url(#jointBone)" d="M476 670 C484 666 493 668 498 675 C502 681 502 688 499 695 L494 708 C491 715 483 718 476 714 C470 710 468 703 471 696 L474 685 C475 679 473 673 476 670 Z"/>
-            <path class="bone" fill="url(#jointBone)" d="M477 718 C484 714 492 716 496 722 C499 727 498 733 495 739 L490 748 C486 755 480 756 474 752 C469 748 468 742 471 736 L474 727 C475 723 474 720 477 718 Z"/>
-            <path class="bone" fill="url(#jointBone)" d="M477 757 C483 754 490 756 493 761 C496 766 495 772 491 777 L486 783 C482 788 476 788 472 784 C468 780 468 774 471 770 L474 763 C475 760 475 758 477 757 Z"/>
+
+          <!-- TOE 3 -->
+
+          <g
+            class="mobile-bone"
+            data-side="0.02"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M476 670
+                C484 666 493 668 498 675
+                C502 681 502 688 499 695
+                L494 708
+                C491 715 483 718 476 714
+                C470 710 468 703 471 696
+                L474 685
+                C475 679 473 673 476 670
+                Z
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M477 718
+                C484 714 492 716 496 722
+                C499 727 498 733 495 739
+                L490 748
+                C486 755 480 756 474 752
+                C469 748 468 742 471 736
+                L474 727
+                C475 723 474 720 477 718
+                Z
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M477 757
+                C483 754 490 756 493 761
+                C496 766 495 772 491 777
+                L486 783
+                C482 788 476 788 472 784
+                C468 780 468 774 471 770
+                L474 763
+                C475 760 475 758 477 757
+                Z
+              "
+            />
+
           </g>
 
-          <!-- toe 4 -->
-          <g class="mobile-bone" data-side="0.38" filter="url(#shadow)">
-            <path class="bone" fill="url(#jointBone)" d="M517 668 C525 664 534 667 539 673 C543 679 543 686 540 693 L535 706 C532 713 524 716 518 712 C512 708 510 701 513 694 L515 683 C517 677 514 671 517 668 Z"/>
-            <path class="bone" fill="url(#jointBone)" d="M518 716 C525 712 533 714 537 720 C540 725 539 731 536 737 L531 746 C527 753 521 754 515 750 C510 746 509 740 512 734 L515 725 C516 721 515 718 518 716 Z"/>
-            <path class="bone" fill="url(#jointBone)" d="M519 754 C525 751 532 753 535 758 C538 763 537 769 533 774 L528 780 C524 785 518 785 514 781 C510 777 510 771 513 767 L516 760 C517 757 517 755 519 754 Z"/>
+
+          <!-- TOE 4 -->
+
+          <g
+            class="mobile-bone"
+            data-side="0.38"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M517 668
+                C525 664 534 667 539 673
+                C543 679 543 686 540 693
+                L535 706
+                C532 713 524 716 518 712
+                C512 708 510 701 513 694
+                L515 683
+                C517 677 514 671 517 668
+                Z
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M518 716
+                C525 712 533 714 537 720
+                C540 725 539 731 536 737
+                L531 746
+                C527 753 521 754 515 750
+                C510 746 509 740 512 734
+                L515 725
+                C516 721 515 718 518 716
+                Z
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M519 754
+                C525 751 532 753 535 758
+                C538 763 537 769 533 774
+                L528 780
+                C524 785 518 785 514 781
+                C510 777 510 771 513 767
+                L516 760
+                C517 757 517 755 519 754
+                Z
+              "
+            />
+
           </g>
 
-          <!-- toe 5 -->
-          <g class="mobile-bone" data-side="0.72" filter="url(#shadow)">
-            <path class="bone" fill="url(#jointBone)" d="M555 672 C563 668 572 670 576 677 C580 683 580 690 577 697 L572 709 C569 716 562 718 556 714 C550 710 548 703 551 696 L553 686 C555 680 552 675 555 672 Z"/>
-            <path class="bone" fill="url(#jointBone)" d="M556 719 C563 715 571 717 575 723 C578 728 577 734 574 740 L569 749 C565 756 559 757 553 753 C548 749 547 743 550 737 L553 728 C554 724 553 721 556 719 Z"/>
-            <path class="bone" fill="url(#jointBone)" d="M557 757 C563 754 570 756 573 761 C576 766 575 772 571 777 L566 783 C562 788 556 788 552 784 C548 780 548 774 551 770 L554 763 C555 760 555 758 557 757 Z"/>
+
+          <!-- TOE 5 -->
+
+          <g
+            class="mobile-bone"
+            data-side="0.72"
+            filter="url(#shadow)"
+          >
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M555 672
+                C563 668 572 670 576 677
+                C580 683 580 690 577 697
+                L572 709
+                C569 716 562 718 556 714
+                C550 710 548 703 551 696
+                L553 686
+                C555 680 552 675 555 672
+                Z
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M556 719
+                C563 715 571 717 575 723
+                C578 728 577 734 574 740
+                L569 749
+                C565 756 559 757 553 753
+                C548 749 547 743 550 737
+                L553 728
+                C554 724 553 721 556 719
+                Z
+              "
+            />
+
+            <path
+              class="bone"
+              fill="url(#jointBone)"
+              d="
+                M557 757
+                C563 754 570 756 573 761
+                C576 766 575 772 571 777
+                L566 783
+                C562 788 556 788 552 784
+                C548 780 548 774 551 770
+                L554 763
+                C555 760 555 758 557 757
+                Z
+              "
+            />
+
           </g>
 
         </g>
 
-        <!-- lateral ligaments: fixed fibular origins; ATFL/CFL are superficial, PTFL is deeper and more posterior -->
+
+        <!-- ================= LATERAL LIGAMENTS ================= -->
+
         <g id="ligaments">
+
           <path id="atflShadowA" class="lig-shadow"/>
           <path id="atflShadowB" class="lig-shadow"/>
           <path id="atflA" class="lig"/>
@@ -563,540 +1665,1715 @@ input[type=range]{width:100%;accent-color:#7ddce6}
           <path id="atflFray1" class="fray"/>
           <path id="atflFray2" class="fray"/>
           <path id="atflFray3" class="fray"/>
+
           <path id="cflFray1" class="fray"/>
           <path id="cflFray2" class="fray"/>
           <path id="cflFray3" class="fray"/>
+
           <path id="ptflFray1" class="fray"/>
           <path id="ptflFray2" class="fray"/>
           <path id="ptflFray3" class="fray"/>
+
         </g>
 
-        <!-- bone labels -->
-        <path class="bone-line" d="M352 112 L402 125"/>
-        <text class="bone-label" x="292" y="108">Tibia</text>
 
-        <path class="bone-line" d="M612 118 L585 137"/>
-        <text class="bone-label" x="614" y="113">Fibula</text>
+        <!-- ================= LABELS ================= -->
 
-        <path class="bone-line" d="M344 393 L422 390"/>
-        <text class="bone-label" x="280" y="390">Talus</text>
+        <path
+          class="bone-line"
+          d="M352 112 L402 125"
+        />
 
-        <path class="bone-line" d="M653 465 L580 460"/>
-        <text class="bone-label" x="658" y="469">Calcaneus</text>
+        <text
+          class="bone-label"
+          x="292"
+          y="108"
+        >
+          Tibia
+        </text>
 
-        <path class="bone-line" d="M322 470 L405 472"/>
-        <text class="bone-label" x="256" y="468">Navicular</text>
 
-        <path class="bone-line" d="M664 532 L594 531"/>
-        <text class="bone-label" x="668" y="536">Cuboid</text>
+        <path
+          class="bone-line"
+          d="M612 118 L585 137"
+        />
 
-        <text class="bone-label" x="319" y="553">Medial</text>
-        <text class="bone-label" x="329" y="568">cuneiform</text>
+        <text
+          class="bone-label"
+          x="614"
+          y="113"
+        >
+          Fibula
+        </text>
 
-        <text class="bone-label" x="594" y="599">5th metatarsal</text>
 
-        <!-- ligament tags -->
-        <g id="atflTag" class="lig-tag"><rect width="57" height="25" rx="7"/><text x="12" y="17">ATFL</text></g>
-        <g id="cflTag" class="lig-tag"><rect width="49" height="25" rx="7"/><text x="12" y="17">CFL</text></g>
-        <g id="ptflTag" class="lig-tag"><rect width="55" height="25" rx="7"/><text x="11" y="17">PTFL</text></g>
+        <path
+          class="bone-line"
+          d="M344 393 L422 390"
+        />
 
-        <!-- PTFL depth cue: this ligament lies posteriorly and is partly hidden from this view -->
-        <path id="ptflPosteriorLeader" class="ptfl-posterior-leader" d=""/>
+        <text
+          class="bone-label"
+          x="280"
+          y="390"
+        >
+          Talus
+        </text>
 
-        <g id="ptflPosteriorNote" class="ptfl-posterior-note">
-          <rect width="170" height="43" rx="8"/>
-          <text class="main" x="11" y="17">PTFL — POSTERIOR / DEEP</text>
-          <text class="sub" x="11" y="33">partly obscured in this view</text>
+
+        <path
+          class="bone-line"
+          d="M653 465 L580 460"
+        />
+
+        <text
+          class="bone-label"
+          x="658"
+          y="469"
+        >
+          Calcaneus
+        </text>
+
+
+        <path
+          class="bone-line"
+          d="M322 470 L405 472"
+        />
+
+        <text
+          class="bone-label"
+          x="256"
+          y="468"
+        >
+          Navicular
+        </text>
+
+
+        <path
+          class="bone-line"
+          d="M664 532 L594 531"
+        />
+
+        <text
+          class="bone-label"
+          x="668"
+          y="536"
+        >
+          Cuboid
+        </text>
+
+
+        <text
+          class="bone-label"
+          x="319"
+          y="553"
+        >
+          Medial
+        </text>
+
+        <text
+          class="bone-label"
+          x="329"
+          y="568"
+        >
+          cuneiform
+        </text>
+
+
+        <text
+          class="bone-label"
+          x="594"
+          y="599"
+        >
+          5th metatarsal
+        </text>
+
+
+        <!-- LIGAMENT TAGS -->
+
+        <g
+          id="atflTag"
+          class="lig-tag"
+        >
+          <rect
+            width="57"
+            height="25"
+            rx="7"
+          />
+
+          <text
+            x="12"
+            y="17"
+          >
+            ATFL
+          </text>
+        </g>
+
+
+        <g
+          id="cflTag"
+          class="lig-tag"
+        >
+          <rect
+            width="49"
+            height="25"
+            rx="7"
+          />
+
+          <text
+            x="12"
+            y="17"
+          >
+            CFL
+          </text>
+        </g>
+
+
+        <g
+          id="ptflTag"
+          class="lig-tag"
+        >
+          <rect
+            width="55"
+            height="25"
+            rx="7"
+          />
+
+          <text
+            x="11"
+            y="17"
+          >
+            PTFL
+          </text>
+        </g>
+
+
+        <!-- PTFL DEPTH CUE -->
+
+        <path
+          id="ptflPosteriorLeader"
+          class="ptfl-posterior-leader"
+          d=""
+        />
+
+
+        <g
+          id="ptflPosteriorNote"
+          class="ptfl-posterior-note"
+        >
+
+          <rect
+            width="170"
+            height="43"
+            rx="8"
+          />
+
+          <text
+            class="main"
+            x="11"
+            y="17"
+          >
+            PTFL — POSTERIOR / DEEP
+          </text>
+
+          <text
+            class="sub"
+            x="11"
+            y="33"
+          >
+            partly obscured in this view
+          </text>
+
         </g>
 
       </svg>
 
+
+      <!-- ================= CONTROLS ================= -->
+
       <div class="controls">
+
         <div class="control-title">
           <span>0°</span>
           <span>Inversion</span>
           <span>45°</span>
         </div>
-        <input id="slider" type="range" min="0" max="45" step="1" value="0">
+
+        <input
+          id="slider"
+          type="range"
+          min="0"
+          max="45"
+          step="1"
+          value="0"
+        >
+
         <div class="note">
-          In this anterior-biased camera, inversion is shown by the <strong>medial side of the foot rising</strong> and the
-          <strong>lateral border descending</strong> relative to the fixed tibia/fibula. Normal inversion varies substantially
-          between people and measurement methods; roughly <strong>25–35°</strong> is a reasonable teaching range.
-          <strong>There is no single inversion angle that automatically causes a sprain or ligament rupture.</strong>
-          To make a <strong>2D teaching model</strong> read more clearly, the displayed roll is now <strong>visually amplified</strong>
-          while the numerical angle labels and injury-zone data remain unchanged.
+          In this anterior-biased camera, inversion is shown by the
+          <strong>medial side of the foot rising</strong> and the
+          <strong>lateral border descending</strong> relative to the fixed tibia/fibula.
+
+          The Grade I–III labels are
+          <strong>illustrative teaching states</strong>, not validated angle-based diagnostic thresholds.
+
+          Clinical sprain grading depends on the degree of ligament injury,
+          laxity, symptoms and functional impairment.
+
+          <strong>
+            There is no single inversion angle that defines a sprain grade
+            or guarantees ligament rupture.
+          </strong>
+
+          To make a <strong>2D teaching model</strong> read more clearly,
+          the displayed roll is <strong>visually amplified</strong>.
         </div>
+
       </div>
+
     </section>
+
+
+    <!-- ================= SIDE PANEL ================= -->
 
     <aside class="side">
 
       <section class="card panel">
+
         <div class="phases">
-          <div id="normal" class="phase normal active"><strong>Physiological</strong><span>0–30°</span></div>
-          <div id="strain" class="phase strain"><strong>End-range</strong><span>31–35°</span></div>
-          <div id="tear" class="phase tear"><strong>Forced inversion</strong><span>36–45°</span></div>
+
+          <div
+            id="normal"
+            class="phase normal active"
+          >
+            <strong>Physiological</strong>
+            <span>0–25°</span>
+          </div>
+
+          <div
+            id="grade1"
+            class="phase grade1"
+          >
+            <strong>Grade I</strong>
+            <span>26–30°</span>
+          </div>
+
+          <div
+            id="grade2"
+            class="phase grade2"
+          >
+            <strong>Grade II</strong>
+            <span>31–35°</span>
+          </div>
+
+          <div
+            id="grade3"
+            class="phase grade3"
+          >
+            <strong>Grade III</strong>
+            <span>36–45°</span>
+          </div>
+
         </div>
-        <div id="rev" class="rev green">✓ Reversible — intact</div>
+
+
+        <div
+          id="rev"
+          class="rev green"
+        >
+          ✓ Physiological inversion
+        </div>
+
       </section>
 
+
       <section class="card panel">
-        <h2>Sequential ligament loading / injury</h2>
+
+        <h2>
+          Sequential ligament involvement
+        </h2>
+
         <div class="rows">
-          <div class="row"><b>ATFL</b><span id="atflStatus">Intact</span></div>
-          <div class="row"><b>CFL</b><span id="cflStatus">Intact</span></div>
-          <div class="row"><b>PTFL</b><span id="ptflStatus">Intact</span></div>
+
+          <div class="row">
+            <b>ATFL</b>
+            <span id="atflStatus">
+              Intact
+            </span>
+          </div>
+
+          <div class="row">
+            <b>CFL</b>
+            <span id="cflStatus">
+              Intact
+            </span>
+          </div>
+
+          <div class="row">
+            <b>PTFL</b>
+            <span id="ptflStatus">
+              Intact
+            </span>
+          </div>
+
         </div>
+
       </section>
+
 
       <section class="card panel">
-        <h2>Ligament colour</h2>
+
+        <h2>
+          Ligament colour
+        </h2>
+
         <div class="legend">
-          <div class="key"><span class="sw g"></span>Intact</div>
-          <div class="key"><span class="sw y"></span>Mild strain</div>
-          <div class="key"><span class="sw o"></span>Marked strain</div>
-          <div class="key"><span class="sw r"></span>Simulated rupture</div>
+
+          <div class="key">
+            <span class="sw g"></span>
+            Intact
+          </div>
+
+          <div class="key">
+            <span class="sw y"></span>
+            Mild strain
+          </div>
+
+          <div class="key">
+            <span class="sw o"></span>
+            Marked strain
+          </div>
+
+          <div class="key">
+            <span class="sw r"></span>
+            Simulated rupture
+          </div>
+
         </div>
+
       </section>
 
-      <section class="card panel anatomy-copy">
-        <strong style="color:#eaf4f7">Angle interpretation:</strong>
-        0–30° is shown as physiological inversion, 31–35° as end-range loading, and 36–45° as a forced-inversion injury simulation.
-        These are <strong>teaching zones</strong>, not clinical thresholds: ligament failure depends on force, loading rate,
-        plantarflexion/dorsiflexion position, previous injury and individual tissue properties.
-      </section>
 
       <section class="card panel anatomy-copy">
-        <strong style="color:#eaf4f7">View logic:</strong>
-        this is intentionally not a lateral silhouette. The camera is primarily anterior, so all five rays terminate at a similar distal level and the forefoot reads as a fan rather than a staircase. A small lateral bias keeps the fibula, lateral malleolus, cuboid and fifth ray more visible for teaching the lateral ligament complex.
+
+        <strong style="color:#eaf4f7">
+          Sprain-grade simulation:
+        </strong>
+
+        The model progresses from physiological inversion to simulated
+        Grade I, Grade II and Grade III lateral ankle sprains.
+
+        These are
+        <strong>teaching zones rather than clinical angle thresholds</strong>.
+
+        In clinical practice, sprain grade is based on the extent of ligament
+        injury, laxity, symptoms and functional impairment, not a specific
+        inversion angle.
+
+      </section>
+
+
+      <section class="card panel anatomy-copy">
+
+        <strong style="color:#eaf4f7">
+          View logic:
+        </strong>
+
+        this is intentionally not a lateral silhouette.
+
+        The camera is primarily anterior, so all five rays terminate at a
+        similar distal level and the forefoot reads as a fan rather than a
+        staircase.
+
+        A small lateral bias keeps the fibula, lateral malleolus, cuboid and
+        fifth ray more visible for teaching the lateral ligament complex.
+
       </section>
 
     </aside>
 
   </div>
+
 </div>
+
 
 <script>
 (() => {
 
-const slider = document.getElementById("slider");
-const angleOut = document.getElementById("angleOut");
-const normal = document.getElementById("normal");
-const strain = document.getElementById("strain");
-const tear = document.getElementById("tear");
-const rev = document.getElementById("rev");
-const atflStatus = document.getElementById("atflStatus");
-const cflStatus = document.getElementById("cflStatus");
-const ptflStatus = document.getElementById("ptflStatus");
-const ptflPosteriorNote = document.getElementById("ptflPosteriorNote");
-const ptflPosteriorLeader = document.getElementById("ptflPosteriorLeader");
+const slider =
+  document.getElementById("slider");
+
+const angleOut =
+  document.getElementById("angleOut");
+
+const normal =
+  document.getElementById("normal");
+
+const grade1 =
+  document.getElementById("grade1");
+
+const grade2 =
+  document.getElementById("grade2");
+
+const grade3 =
+  document.getElementById("grade3");
+
+const rev =
+  document.getElementById("rev");
+
+const atflStatus =
+  document.getElementById("atflStatus");
+
+const cflStatus =
+  document.getElementById("cflStatus");
+
+const ptflStatus =
+  document.getElementById("ptflStatus");
+
+const ptflPosteriorNote =
+  document.getElementById("ptflPosteriorNote");
+
+const ptflPosteriorLeader =
+  document.getElementById("ptflPosteriorLeader");
+
 
 const GREEN=[67,209,125];
 const YELLOW=[240,216,74];
 const ORANGE=[240,155,63];
 const RED=[255,85,92];
 
-function rgb(c){return `rgb(${c[0]},${c[1]},${c[2]})`;}
-function mix(a,b,t){
-  t=Math.max(0,Math.min(1,t));
-  return rgb(a.map((v,i)=>Math.round(v+(b[i]-v)*t)));
+
+function rgb(c){
+  return `rgb(${c[0]},${c[1]},${c[2]})`;
 }
+
+
+function mix(a,b,t){
+
+  t=Math.max(
+    0,
+    Math.min(1,t)
+  );
+
+  return rgb(
+    a.map(
+      (v,i)=>
+        Math.round(
+          v+(b[i]-v)*t
+        )
+    )
+  );
+
+}
+
 
 /*
   IMPORTANT:
-  There is no validated degree value at which a ligament must tear.
 
-  These functions deliberately keep ordinary inversion within a
-  physiological/end-range zone and only animate rupture once the
-  model enters clearly forced inversion.
+  The degree ranges below are illustrative teaching zones.
 
-  The sequence remains anatomically appropriate:
-    ATFL first -> CFL later -> PTFL usually spared.
+  They are NOT validated clinical angle-based grading thresholds.
+
+  Simplified injury sequence:
+
+  ATFL first
+  -> CFL later
+  -> PTFL usually spared.
 */
+
 
 function atflState(a){
 
-  /* Ordinary physiological inversion */
   if(a<=25){
-    return {
+
+    return{
       label:"Intact",
       color:rgb(GREEN),
       torn:false,
       gap:0
     };
+
   }
 
-  /* Approaching the upper part of normal / end-range */
+
   if(a<=30){
-    return {
-      label:"Increasing tension",
-      color:mix(GREEN,YELLOW,(a-26)/4),
+
+    return{
+      label:"Mild strain",
+      color:rgb(YELLOW),
       torn:false,
       gap:0
     };
+
   }
 
-  /* End-range / high ligament loading, but not an automatic tear */
+
   if(a<=35){
-    return {
-      label:"Marked strain / high risk",
-      color:mix(YELLOW,ORANGE,(a-31)/4),
+
+    return{
+      label:"Marked strain / partial injury",
+      color:rgb(ORANGE),
       torn:false,
       gap:0
     };
+
   }
 
-  /*
-    Forced-inversion injury simulation.
-    Red discontinuity is illustrative, not a diagnostic 36° cut-off.
-  */
-  return {
+
+  return{
+
     label:"Simulated tear",
     color:rgb(RED),
     torn:true,
-    gap:.06+Math.min(1,(a-36)/9)*.15
+
+    gap:
+      .06+
+      Math.min(
+        1,
+        (a-36)/9
+      )*.15
+
   };
+
 }
+
 
 
 function cflState(a){
 
-  /* CFL is generally less involved early than ATFL */
   if(a<=30){
-    return {
+
+    return{
       label:"Intact",
       color:rgb(GREEN),
       torn:false,
       gap:0
     };
+
   }
 
-  /* End-range inversion begins to recruit the CFL */
+
   if(a<=35){
-    return {
-      label:"Increasing tension",
-      color:mix(GREEN,YELLOW,(a-31)/4),
+
+    return{
+      label:"Mild strain",
+      color:rgb(YELLOW),
       torn:false,
       gap:0
     };
+
   }
 
-  /* More severe forced inversion */
+
   if(a<=40){
-    return {
-      label:"Marked strain / high risk",
-      color:mix(YELLOW,ORANGE,(a-36)/4),
+
+    return{
+      label:"Marked strain / partial injury",
+      color:rgb(ORANGE),
       torn:false,
       gap:0
     };
+
   }
 
-  /*
-    CFL rupture is animated only after substantial forced inversion
-    and after the ATFL has already failed.
-  */
-  return {
+
+  return{
+
     label:"Simulated tear",
     color:rgb(RED),
     torn:true,
-    gap:.05+Math.min(1,(a-41)/4)*.11
+
+    gap:
+      .05+
+      Math.min(
+        1,
+        (a-41)/4
+      )*.11
+
   };
+
 }
+
 
 
 function ptflState(a){
 
-  /*
-    PTFL is rarely injured in an uncomplicated lateral inversion sprain.
-    It therefore does NOT rupture anywhere on this 0–45° slider.
-  */
   if(a<=40){
-    return {
+
+    return{
       label:"Usually intact",
       color:rgb(GREEN),
       torn:false,
       gap:0
     };
+
   }
 
-  return {
+
+  return{
+
     label:"Loaded — usually intact",
-    color:mix(YELLOW,ORANGE,(a-41)/4),
+    color:rgb(ORANGE),
     torn:false,
     gap:0
+
   };
+
 }
 
+
+
 function stateTextColor(s){
-  if(s.torn)return rgb(RED);
+
+  if(s.torn){
+    return rgb(RED);
+  }
 
   if(
-    s.label.includes("Marked strain") ||
+    s.label.includes("Marked") ||
     s.label.includes("Loaded")
   ){
     return rgb(ORANGE);
   }
 
   if(
-    s.label.includes("tension")
+    s.label.includes("Mild")
   ){
     return rgb(YELLOW);
   }
 
   return rgb(GREEN);
+
 }
+
 
 /*
   FRONT-BASED INVERSION MODEL
 
   Every mobile bone carries data-side:
-    negative = medial
-    positive = lateral
+
+  negative = medial
+  positive = lateral
 
   In inversion:
-    medial structures rise
-    lateral structures descend
+
+  medial structures rise
+  lateral structures descend
 
   Because this is a 2D anterior / slightly anterolateral drawing,
-  literal-angle motion reads as too subtle on screen. So the visual
-  projection is intentionally amplified while the slider value and
-  injury-zone data stay the same.
+  literal-angle motion reads as too subtle on screen.
+
+  The visual projection is intentionally amplified while the slider
+  value and injury-zone data stay the same.
 */
-const movingBones=[...document.querySelectorAll(".mobile-bone")];
+
+const movingBones=[
+  ...document.querySelectorAll(".mobile-bone")
+];
+
 
 function visualRollAngle(angle){
-
-  /*
-    Angle shown to the eye, not the educational label.
-
-    0–30° gets a moderate boost.
-    31–45° gets a stronger boost so end-range inversion actually
-    looks severe rather than like a slight bend.
-
-    Examples:
-      15° -> ~21°
-      30° -> ~42°
-      45° -> ~66°
-  */
 
   if(angle<=30){
     return angle*1.4;
   }
 
-  return 42 + (angle-30)*1.6;
+  return 42+(angle-30)*1.6;
+
 }
+
 
 function applyBoneRoll(angle){
-  const displayAngle=visualRollAngle(angle);
-  const r=displayAngle*Math.PI/180;
 
-  /*
-    Increased amplitude so the medial-lateral height difference
-    reads more like the angle displayed on the slider.
-  */
-  const amp=110*Math.sin(r);
+  const displayAngle=
+    visualRollAngle(angle);
 
-  /*
-    Slightly stronger foreshortening of vertical depth to support
-    the visual impression of roll, without introducing
-    dorsiflexion/plantarflexion.
-  */
-  const depthScale=1-(1-Math.cos(r))*0.24;
+  const r=
+    displayAngle*Math.PI/180;
 
-  movingBones.forEach(el=>{
-    const side=parseFloat(el.dataset.side||"0");
-    const dy=side*amp;
-    const squash=1-(Math.abs(side)*0.04*(1-depthScale));
-    el.style.transform=`translate(0px, ${dy.toFixed(2)}px) scale(${squash.toFixed(4)}, ${depthScale.toFixed(4)})`;
-  });
+  const amp=
+    110*Math.sin(r);
+
+  const depthScale=
+    1-(1-Math.cos(r))*0.24;
+
+
+  movingBones.forEach(
+    el=>{
+
+      const side=
+        parseFloat(
+          el.dataset.side||"0"
+        );
+
+      const dy=
+        side*amp;
+
+      const squash=
+        1-
+        (
+          Math.abs(side)*
+          .04*
+          (1-depthScale)
+        );
+
+      el.style.transform=
+        `translate(0px, ${dy.toFixed(2)}px)
+         scale(${squash.toFixed(4)}, ${depthScale.toFixed(4)})`;
+
+    }
+  );
+
 }
+
 
 /*
-  Ligament insertions also roll according to the same medial/lateral rule.
+  Ligament insertions roll according to the same medial/lateral rule.
 */
-const origins={
-  atfl:{x:584,y:365},
-  cfl:{x:580,y:381},
 
-  /*
-    PTFL origin:
-    malleolar fossa on the posteromedial aspect of the lateral malleolus.
-    In this anterior / slight anterolateral projection it should sit a bit
-    more medial and slightly superior/deep than ATFL/CFL.
-  */
-  ptfl:{x:562,y:352}
+const origins={
+
+  atfl:{
+    x:584,
+    y:365
+  },
+
+  cfl:{
+    x:580,
+    y:381
+  },
+
+  ptfl:{
+    x:562,
+    y:352
+  }
+
 };
+
 
 const insertions={
-  atfl:{x:533,y:389,side:.35},
-  cfl:{x:548,y:470,side:.60},
 
-  /*
-    PTFL insertion:
-    posterior process of the talus (especially around the lateral tubercle).
-    So it should run more horizontally/posteromedially from the fibula to the
-    posterior talus rather than dropping like the CFL.
-  */
-  ptfl:{x:486,y:377,side:.12}
+  atfl:{
+    x:533,
+    y:389,
+    side:.35
+  },
+
+  cfl:{
+    x:548,
+    y:470,
+    side:.60
+  },
+
+  ptfl:{
+    x:486,
+    y:377,
+    side:.12
+  }
+
 };
 
+
 function rolledPoint(p,a){
-  const displayAngle=visualRollAngle(a);
-  const r=displayAngle*Math.PI/180;
-  const amp=110*Math.sin(r);
-  return {x:p.x,y:p.y+p.side*amp};
-}
 
-function qPoint(a,b,bend,t){
-  const c={x:(a.x+b.x)/2,y:(a.y+b.y)/2+bend};
-  const u=1-t;
-  return {
-    x:u*u*a.x+2*u*t*c.x+t*t*b.x,
-    y:u*u*a.y+2*u*t*c.y+t*t*b.y
+  const displayAngle=
+    visualRollAngle(a);
+
+  const r=
+    displayAngle*Math.PI/180;
+
+  const amp=
+    110*Math.sin(r);
+
+  return{
+    x:p.x,
+    y:p.y+p.side*amp
   };
+
 }
 
-function fullPath(a,b,bend){
-  const c={x:(a.x+b.x)/2,y:(a.y+b.y)/2+bend};
-  return `M ${a.x} ${a.y} Q ${c.x} ${c.y} ${b.x} ${b.y}`;
+
+function qPoint(
+  a,
+  b,
+  bend,
+  t
+){
+
+  const c={
+    x:(a.x+b.x)/2,
+    y:(a.y+b.y)/2+bend
+  };
+
+  const u=
+    1-t;
+
+  return{
+
+    x:
+      u*u*a.x+
+      2*u*t*c.x+
+      t*t*b.x,
+
+    y:
+      u*u*a.y+
+      2*u*t*c.y+
+      t*t*b.y
+
+  };
+
 }
 
-function partialPath(a,b,bend,t0,t1){
-  const p0=qPoint(a,b,bend,t0);
-  const pm=qPoint(a,b,bend,(t0+t1)/2);
-  const p1=qPoint(a,b,bend,t1);
-  return `M ${p0.x} ${p0.y} Q ${pm.x} ${pm.y} ${p1.x} ${p1.y}`;
+
+function fullPath(
+  a,
+  b,
+  bend
+){
+
+  const c={
+    x:(a.x+b.x)/2,
+    y:(a.y+b.y)/2+bend
+  };
+
+  return`
+    M ${a.x} ${a.y}
+    Q ${c.x} ${c.y}
+    ${b.x} ${b.y}
+  `;
+
 }
 
-function drawLig(name,start,end,bend,state){
-  const A=document.getElementById(name+"A");
-  const B=document.getElementById(name+"B");
-  const sA=document.getElementById(name+"ShadowA");
-  const sB=document.getElementById(name+"ShadowB");
 
-  A.style.stroke=state.color;
-  B.style.stroke=state.color;
+function partialPath(
+  a,
+  b,
+  bend,
+  t0,
+  t1
+){
 
-  let left=1,right=1;
-  const full=fullPath(start,end,bend);
+  const p0=
+    qPoint(
+      a,
+      b,
+      bend,
+      t0
+    );
+
+  const pm=
+    qPoint(
+      a,
+      b,
+      bend,
+      (t0+t1)/2
+    );
+
+  const p1=
+    qPoint(
+      a,
+      b,
+      bend,
+      t1
+    );
+
+  return`
+    M ${p0.x} ${p0.y}
+    Q ${pm.x} ${pm.y}
+    ${p1.x} ${p1.y}
+  `;
+
+}
+
+
+function drawLig(
+  name,
+  start,
+  end,
+  bend,
+  state
+){
+
+  const A=
+    document.getElementById(
+      name+"A"
+    );
+
+  const B=
+    document.getElementById(
+      name+"B"
+    );
+
+  const sA=
+    document.getElementById(
+      name+"ShadowA"
+    );
+
+  const sB=
+    document.getElementById(
+      name+"ShadowB"
+    );
+
+
+  A.style.stroke=
+    state.color;
+
+  B.style.stroke=
+    state.color;
+
+
+  let left=1;
+  let right=1;
+
+  const full=
+    fullPath(
+      start,
+      end,
+      bend
+    );
+
 
   if(state.torn){
+
     const centre=.57;
-    left=centre-state.gap/2;
-    right=centre+state.gap/2;
-    const p1=partialPath(start,end,bend,0,left);
-    const p2=partialPath(start,end,bend,right,1);
-    A.setAttribute("d",p1); B.setAttribute("d",p2);
-    sA.setAttribute("d",p1); sB.setAttribute("d",p2);
-  }else{
-    A.setAttribute("d",full); B.setAttribute("d","");
-    sA.setAttribute("d",full); sB.setAttribute("d","");
+
+    left=
+      centre-
+      state.gap/2;
+
+    right=
+      centre+
+      state.gap/2;
+
+
+    const p1=
+      partialPath(
+        start,
+        end,
+        bend,
+        0,
+        left
+      );
+
+    const p2=
+      partialPath(
+        start,
+        end,
+        bend,
+        right,
+        1
+      );
+
+
+    A.setAttribute(
+      "d",
+      p1
+    );
+
+    B.setAttribute(
+      "d",
+      p2
+    );
+
+    sA.setAttribute(
+      "d",
+      p1
+    );
+
+    sB.setAttribute(
+      "d",
+      p2
+    );
+
   }
 
-  [1,2,3].forEach((n,i)=>{
-    const f=document.getElementById(name+"Fiber"+n);
-    const off=(i-1)*2.8;
-    const fs={x:start.x,y:start.y+off};
-    const fe={x:end.x,y:end.y+off};
-    f.setAttribute("d",state.torn?partialPath(fs,fe,bend,0,left):fullPath(fs,fe,bend));
-    f.style.opacity=state.torn?.3:.7;
-  });
+  else{
 
-  return {left};
-}
+    A.setAttribute(
+      "d",
+      full
+    );
 
-function fray(name,start,end,bend,t,strength){
-  for(let i=1;i<=3;i++){
-    const el=document.getElementById(name+"Fray"+i);
-    if(strength<=0){el.setAttribute("d","");continue;}
-    const p=qPoint(start,end,bend,t);
-    const dx=end.x-start.x,dy=end.y-start.y,len=Math.hypot(dx,dy)||1;
-    const nx=-dy/len,ny=dx/len,spread=(i-2)*6;
-    el.setAttribute("d",`M ${p.x} ${p.y} Q ${p.x+nx*spread} ${p.y+ny*spread} ${p.x+nx*spread+(i-2)*4} ${p.y+ny*spread+9}`);
-    el.style.opacity=Math.min(1,.45+strength*.55);
+    B.setAttribute(
+      "d",
+      ""
+    );
+
+    sA.setAttribute(
+      "d",
+      full
+    );
+
+    sB.setAttribute(
+      "d",
+      ""
+    );
+
   }
+
+
+  [1,2,3].forEach(
+    (n,i)=>{
+
+      const f=
+        document.getElementById(
+          name+
+          "Fiber"+
+          n
+        );
+
+      const off=
+        (i-1)*2.8;
+
+      const fs={
+        x:start.x,
+        y:start.y+off
+      };
+
+      const fe={
+        x:end.x,
+        y:end.y+off
+      };
+
+
+      f.setAttribute(
+
+        "d",
+
+        state.torn
+        ?
+        partialPath(
+          fs,
+          fe,
+          bend,
+          0,
+          left
+        )
+        :
+        fullPath(
+          fs,
+          fe,
+          bend
+        )
+
+      );
+
+
+      f.style.opacity=
+        state.torn
+        ?
+        .3
+        :
+        .7;
+
+    }
+  );
+
+
+  return{
+    left
+  };
+
 }
 
-function moveTag(id,start,end,bend,t,dx,dy){
-  const p=qPoint(start,end,bend,t);
-  document.getElementById(id).setAttribute("transform",`translate(${p.x+dx} ${p.y+dy})`);
+
+function fray(
+  name,
+  start,
+  end,
+  bend,
+  t,
+  strength
+){
+
+  for(
+    let i=1;
+    i<=3;
+    i++
+  ){
+
+    const el=
+      document.getElementById(
+        name+
+        "Fray"+
+        i
+      );
+
+
+    if(
+      strength<=0
+    ){
+
+      el.setAttribute(
+        "d",
+        ""
+      );
+
+      continue;
+
+    }
+
+
+    const p=
+      qPoint(
+        start,
+        end,
+        bend,
+        t
+      );
+
+
+    const dx=
+      end.x-
+      start.x;
+
+    const dy=
+      end.y-
+      start.y;
+
+    const len=
+      Math.hypot(
+        dx,
+        dy
+      )||1;
+
+    const nx=
+      -dy/
+      len;
+
+    const ny=
+      dx/
+      len;
+
+    const spread=
+      (i-2)*
+      6;
+
+
+    el.setAttribute(
+
+      "d",
+
+      `
+        M ${p.x} ${p.y}
+
+        Q
+        ${p.x+nx*spread}
+        ${p.y+ny*spread}
+
+        ${p.x+nx*spread+(i-2)*4}
+        ${p.y+ny*spread+9}
+      `
+
+    );
+
+
+    el.style.opacity=
+      Math.min(
+        1,
+        .45+
+        strength*.55
+      );
+
+  }
+
 }
+
+
+function moveTag(
+  id,
+  start,
+  end,
+  bend,
+  t,
+  dx,
+  dy
+){
+
+  const p=
+    qPoint(
+      start,
+      end,
+      bend,
+      t
+    );
+
+
+  document
+    .getElementById(id)
+    .setAttribute(
+
+      "transform",
+
+      `translate(
+        ${p.x+dx}
+        ${p.y+dy}
+      )`
+
+    );
+
+}
+
 
 function update(){
-  const a=+slider.value;
-  angleOut.textContent=a;
 
-  const phase=a<=30?"normal":a<=35?"strain":"tear";
-  normal.classList.toggle("active",phase==="normal");
-  strain.classList.toggle("active",phase==="strain");
-  tear.classList.toggle("active",phase==="tear");
+  const a=
+    +slider.value;
 
-  if(phase==="normal"){
-    rev.className="rev green";
-    rev.textContent="✓ Physiological inversion range";
+  angleOut.textContent=
+    a;
+
+
+  const phase=
+    a<=25
+    ?
+    "normal"
+    :
+    a<=30
+    ?
+    "grade1"
+    :
+    a<=35
+    ?
+    "grade2"
+    :
+    "grade3";
+
+
+  normal.classList.toggle(
+    "active",
+    phase==="normal"
+  );
+
+  grade1.classList.toggle(
+    "active",
+    phase==="grade1"
+  );
+
+  grade2.classList.toggle(
+    "active",
+    phase==="grade2"
+  );
+
+  grade3.classList.toggle(
+    "active",
+    phase==="grade3"
+  );
+
+
+  if(
+    phase==="normal"
+  ){
+
+    rev.className=
+      "rev green";
+
+    rev.textContent=
+      "✓ Physiological inversion";
+
   }
-  else if(phase==="strain"){
-    rev.className="rev orange";
-    rev.textContent="⚠ End-range loading — not automatically a sprain";
+
+  else if(
+    phase==="grade1"
+  ){
+
+    rev.className=
+      "rev yellow";
+
+    rev.textContent=
+      "⚠ Grade I sprain simulation — mild ligament injury";
+
   }
+
+  else if(
+    phase==="grade2"
+  ){
+
+    rev.className=
+      "rev orange";
+
+    rev.textContent=
+      "⚠ Grade II sprain simulation — partial ligament injury";
+
+  }
+
   else{
-    rev.className="rev red";
-    rev.textContent="⚠ Forced-inversion injury simulation";
+
+    rev.className=
+      "rev red";
+
+    rev.textContent=
+      "⚠ Grade III sprain simulation — severe ligament injury";
+
   }
+
 
   applyBoneRoll(a);
 
-  const A=atflState(a),C=cflState(a),P=ptflState(a);
-  atflStatus.textContent=A.label;atflStatus.style.color=stateTextColor(A);
-  cflStatus.textContent=C.label;cflStatus.style.color=stateTextColor(C);
-  ptflStatus.textContent=P.label;ptflStatus.style.color=stateTextColor(P);
 
-  const atEnd=rolledPoint(insertions.atfl,a);
-  const cfEnd=rolledPoint(insertions.cfl,a);
-  const ptEnd=rolledPoint(insertions.ptfl,a);
+  const A=
+    atflState(a);
 
-  const at=drawLig("atfl",origins.atfl,atEnd,-6,A);
-  const cf=drawLig("cfl",origins.cfl,cfEnd,4,C);
-  const pt=drawLig("ptfl",origins.ptfl,ptEnd,-24,P);
+  const C=
+    cflState(a);
 
-  fray("atfl",origins.atfl,atEnd,-6,at.left,A.torn?Math.min(1,(a-35)/10):0);
-  fray("cfl",origins.cfl,cfEnd,4,cf.left,C.torn?Math.min(1,(a-40)/5):0);
+  const P=
+    ptflState(a);
 
-  /* PTFL stays continuous on this teaching slider */
-  fray("ptfl",origins.ptfl,ptEnd,-24,pt.left,0);
 
-  moveTag("atflTag",origins.atfl,atEnd,-6,.53,10,-30);
-  moveTag("cflTag",origins.cfl,cfEnd,4,.56,12,8);
-  moveTag("ptflTag",origins.ptfl,ptEnd,-24,.50,-92,-28);
+  atflStatus.textContent=
+    A.label;
 
-  /*
-    Posterior/deep PTFL callout:
-    keep the text box above and lateral to the ligament, with a dashed
-    leader pointing to the PTFL midpoint so students understand that
-    the visible band represents a structure lying behind the ankle.
-  */
-  const ptMid=qPoint(origins.ptfl,ptEnd,-24,.50);
+  atflStatus.style.color=
+    stateTextColor(A);
 
-  const noteX=ptMid.x+48;
-  const noteY=ptMid.y-92;
+
+  cflStatus.textContent=
+    C.label;
+
+  cflStatus.style.color=
+    stateTextColor(C);
+
+
+  ptflStatus.textContent=
+    P.label;
+
+  ptflStatus.style.color=
+    stateTextColor(P);
+
+
+  const atEnd=
+    rolledPoint(
+      insertions.atfl,
+      a
+    );
+
+  const cfEnd=
+    rolledPoint(
+      insertions.cfl,
+      a
+    );
+
+  const ptEnd=
+    rolledPoint(
+      insertions.ptfl,
+      a
+    );
+
+
+  const at=
+    drawLig(
+      "atfl",
+      origins.atfl,
+      atEnd,
+      -6,
+      A
+    );
+
+  const cf=
+    drawLig(
+      "cfl",
+      origins.cfl,
+      cfEnd,
+      4,
+      C
+    );
+
+  const pt=
+    drawLig(
+      "ptfl",
+      origins.ptfl,
+      ptEnd,
+      -24,
+      P
+    );
+
+
+  fray(
+    "atfl",
+    origins.atfl,
+    atEnd,
+    -6,
+    at.left,
+    A.torn
+    ?
+    Math.min(
+      1,
+      (a-35)/10
+    )
+    :
+    0
+  );
+
+
+  fray(
+    "cfl",
+    origins.cfl,
+    cfEnd,
+    4,
+    cf.left,
+    C.torn
+    ?
+    Math.min(
+      1,
+      (a-40)/5
+    )
+    :
+    0
+  );
+
+
+  fray(
+    "ptfl",
+    origins.ptfl,
+    ptEnd,
+    -24,
+    pt.left,
+    0
+  );
+
+
+  moveTag(
+    "atflTag",
+    origins.atfl,
+    atEnd,
+    -6,
+    .53,
+    10,
+    -30
+  );
+
+
+  moveTag(
+    "cflTag",
+    origins.cfl,
+    cfEnd,
+    4,
+    .56,
+    12,
+    8
+  );
+
+
+  moveTag(
+    "ptflTag",
+    origins.ptfl,
+    ptEnd,
+    -24,
+    .50,
+    -92,
+    -28
+  );
+
+
+  const ptMid=
+    qPoint(
+      origins.ptfl,
+      ptEnd,
+      -24,
+      .50
+    );
+
+
+  const noteX=
+    ptMid.x+
+    48;
+
+  const noteY=
+    ptMid.y-
+    92;
+
 
   ptflPosteriorNote.setAttribute(
+
     "transform",
-    `translate(${noteX.toFixed(1)} ${noteY.toFixed(1)})`
+
+    `translate(
+      ${noteX.toFixed(1)}
+      ${noteY.toFixed(1)}
+    )`
+
   );
+
 
   ptflPosteriorLeader.setAttribute(
+
     "d",
+
     `
-      M ${noteX.toFixed(1)} ${(noteY+31).toFixed(1)}
-      Q ${(noteX-30).toFixed(1)} ${(noteY+38).toFixed(1)}
-      ${ptMid.x.toFixed(1)} ${ptMid.y.toFixed(1)}
+      M
+      ${noteX.toFixed(1)}
+      ${(noteY+31).toFixed(1)}
+
+      Q
+      ${(noteX-30).toFixed(1)}
+      ${(noteY+38).toFixed(1)}
+
+      ${ptMid.x.toFixed(1)}
+      ${ptMid.y.toFixed(1)}
     `
+
   );
+
 }
 
-slider.addEventListener("input",update);
+
+slider.addEventListener(
+  "input",
+  update
+);
+
 update();
+
+})();
+</script>
+
+
+<!--
+  TABLET-FIT SCRIPT
+
+  This runs separately from the anatomy animation.
+
+  It does not change:
+  - SVG coordinates
+  - ligament animation
+  - slider values
+  - grading logic
+  - movement logic
+
+  It only scales the entire original app to fit the current viewport.
+-->
+
+<script>
+(function(){
+
+  const app=
+    document.querySelector(".app");
+
+  if(!app){
+    return;
+  }
+
+
+  function fitTabletViewport(){
+
+    /*
+      Temporarily remove the previous transform so we can
+      measure the original layout at its true size.
+    */
+
+    app.style.transform="none";
+    app.style.left="0px";
+    app.style.top="0px";
+
+
+    const naturalWidth=
+      app.offsetWidth;
+
+    const naturalHeight=
+      app.scrollHeight;
+
+
+    const edge=8;
+
+
+    const availableWidth=
+      Math.max(
+        1,
+        window.innerWidth-edge*2
+      );
+
+
+    const availableHeight=
+      Math.max(
+        1,
+        window.innerHeight-edge*2
+      );
+
+
+    /*
+      Use one uniform scale factor.
+
+      Nothing inside the model is individually resized or rearranged.
+    */
+
+    const scale=
+      Math.min(
+        availableWidth/naturalWidth,
+        availableHeight/naturalHeight,
+        1
+      );
+
+
+    const scaledWidth=
+      naturalWidth*
+      scale;
+
+
+    const scaledHeight=
+      naturalHeight*
+      scale;
+
+
+    /*
+      Centre the complete model inside the available tablet screen.
+    */
+
+    app.style.left=
+      Math.max(
+        edge,
+        (window.innerWidth-scaledWidth)/2
+      )+"px";
+
+
+    app.style.top=
+      Math.max(
+        edge,
+        (window.innerHeight-scaledHeight)/2
+      )+"px";
+
+
+    app.style.transform=
+      `scale(${scale})`;
+
+  }
+
+
+  window.addEventListener(
+    "resize",
+    fitTabletViewport
+  );
+
+
+  window.addEventListener(
+    "orientationchange",
+    ()=>{
+      setTimeout(
+        fitTabletViewport,
+        120
+      );
+    }
+  );
+
+
+  if(
+    document.fonts &&
+    document.fonts.ready
+  ){
+
+    document.fonts.ready.then(
+      fitTabletViewport
+    );
+
+  }
+
+
+  requestAnimationFrame(
+    ()=>{
+      requestAnimationFrame(
+        fitTabletViewport
+      );
+    }
+  );
 
 })();
 </script>
